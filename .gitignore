@@ -1,0 +1,9 @@
+# Secrets itHub Secrets
+k8s/01-secrets.yaml
+
+# Rapport et dossiers de travail
+*.docx
+*.pdf
+_annule-claude/
+_sauvegarde-avant-sondes/
+__pycache__/
